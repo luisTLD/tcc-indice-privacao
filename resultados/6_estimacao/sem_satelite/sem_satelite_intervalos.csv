@@ -1,0 +1,9 @@
+Indicador,validação RF,validação SVM,validação GB,validação Média 3,teste RF,teste SVM,teste GB,teste Média 3
+Renda,"0,8 (empata)","8,3 (piora)","1,2 (empata)","4,2 (piora)","21,0 (piora)","12,8 (piora)","32,6 (piora)","22,1 (piora)"
+Pobres,"0,6 (empata)","1,8 (empata)","-0,6 (empata)","1,2 (empata)","3,1 (piora)","6,3 (piora)","-0,5 (empata)","3,2 (piora)"
+Água,"3,3 (piora)","2,4 (piora)","2,3 (piora)","3,1 (piora)","-6,4 (melhora)","1,8 (empata)","-4,3 (melhora)","-4,1 (melhora)"
+Esgoto,"-1,2 (empata)","0,5 (empata)","-0,6 (empata)","0,5 (empata)","0,1 (empata)","13,8 (piora)","0,2 (empata)","4,8 (piora)"
+Lixo,"5,4 (piora)","5,9 (piora)","3,8 (empata)","5,3 (piora)","0,8 (empata)","-9,1 (melhora)","-2,6 (empata)","-6,1 (melhora)"
+Alfabetização,"4,0 (piora)","5,2 (piora)","4,4 (piora)","4,8 (piora)","1,0 (empata)","-0,3 (empata)","-0,6 (empata)","0,3 (empata)"
+Fundamental,"5,1 (piora)","7,2 (piora)","4,3 (piora)","6,0 (piora)","4,8 (empata)","12,2 (piora)","5,8 (empata)","7,3 (piora)"
+Moradores,"2,3 (empata)","1,3 (empata)","1,3 (empata)","2,2 (empata)","2,6 (piora)","-12,4 (melhora)","0,4 (empata)","-5,9 (melhora)"

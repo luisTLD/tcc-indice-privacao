@@ -1,0 +1,5 @@
+﻿variavel,descricao,unidade,fonte,anos
+luz_soma,"Soma da luz noturna no território (radiância x área), só pixels > 1 nW/cm²/sr, ponderados pela fração dentro do município; grade corrigida por registro",nW/cm²/sr x km²,"Chen et al. NPP-VIIRS-like V2, doi:10.7910/DVN/YGIVCD v10.1",2000–2025
+luz_media,Radiância média do território (luz_soma / área),nW/cm²/sr,"Chen et al. NPP-VIIRS-like V2, doi:10.7910/DVN/YGIVCD v10.1",2000–2025
+luz_frac_acesa,Fração da área com radiância > 1 nW/cm²/sr,0–1,"Chen et al. NPP-VIIRS-like V2, doi:10.7910/DVN/YGIVCD v10.1",2000–2025
+luz_sensib_1px,"Cautela, não usar como preditor: maior mudança relativa da luz_soma se a grade andar 1 pixel (~0,5 km) em qualquer direção; > 0,2 = nível pouco confiável (municípios pequenos, de divisa ou quase sem luz). Se luz_soma = 0, vale 1 quando o deslocamento acende algum pixel",fração,"Chen et al. NPP-VIIRS-like V2, doi:10.7910/DVN/YGIVCD v10.1",2000–2025

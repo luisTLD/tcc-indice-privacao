@@ -1,0 +1,38 @@
+﻿bloco,item,valor,situacao,obs
+estrutura,municípios x anos nas explicativas,22178,OK,
+estrutura,municípios no recorte,250,OK,
+estrutura,colunas sem dicionário,0,OK,
+faixas,pct_dom_agua_rede,3.9–99.9,OK,
+faixas,pct_dom_agua_rede_principal,3.9–99.7,OK,
+faixas,pct_dom_esgoto_rede,0.0–99.5,OK,
+faixas,pct_dom_lixo_coletado,3.3–100.0,OK,
+faixas,pct_pop_energia,34.4–100.0,OK,
+faixas,taxa_alfabetizacao_15mais,53.9–98.0,OK,
+faixas,pct_25mais_fund_completo,2.3–79.8,OK,
+faixas,pct_25mais_medio_completo,0.7–68.2,OK,
+faixas,pct_25mais_superior_completo,0.0–36.1,OK,
+faixas,renda_pc_real,178–4369,OK,
+faixas,renda_pc_real_ibge,349–4300,OK,
+faixas,pct_pobres_linha_fixa,0.0–81.1,OK,
+faixas,pct_dom_paredes_alvenaria,74.1–100.0,OK,
+faixas,pct_dom_paredes_revestidas,48.3–100.0,OK,
+coerência,renda_pc_real x mb_pct_urbano (2000),0.44,OK,"n=250, sinal esperado +1"
+coerência,renda_pc_real x mb_pct_urbano (2010),0.42,OK,"n=250, sinal esperado +1"
+coerência,renda_pc_real x mb_pct_urbano (2022),0.41,OK,"n=250, sinal esperado +1"
+coerência,pct_pobres_linha_fixa x luz_media (2000),-0.54,OK,"n=250, sinal esperado -1"
+coerência,pct_pobres_linha_fixa x luz_media (2010),-0.48,OK,"n=250, sinal esperado -1"
+coerência,pct_pobres_linha_fixa x luz_media (2022),-0.39,OK,"n=250, sinal esperado -1"
+coerência,pct_dom_lixo_coletado x mb_pct_urbano (2000),0.68,OK,"n=250, sinal esperado +1"
+coerência,pct_dom_lixo_coletado x mb_pct_urbano (2010),0.74,OK,"n=250, sinal esperado +1"
+coerência,pct_dom_lixo_coletado x mb_pct_urbano (2022),0.75,OK,"n=250, sinal esperado +1"
+mudança,Δrenda_pc_real x Δmb_pct_urbano (2000-2010),0.3,INFO,"n=250, sinal esperado +1"
+mudança,Δrenda_pc_real x Δmb_pct_urbano (2010-2022),-0.2,INFO,"n=250, sinal esperado +1"
+mudança,Δpct_pobres_linha_fixa x Δluz_media (2000-2010),0.12,INFO,"n=250, sinal esperado -1"
+mudança,Δpct_pobres_linha_fixa x Δluz_media (2010-2022),0.56,INFO,"n=250, sinal esperado -1"
+mudança,Δpct_dom_lixo_coletado x Δmb_pct_urbano (2000-2010),-0.18,INFO,"n=250, sinal esperado +1"
+mudança,Δpct_dom_lixo_coletado x Δmb_pct_urbano (2010-2022),-0.51,INFO,"n=250, sinal esperado +1"
+quebras,mb_pct_silvicultura 2007→2008,+17.2%,INFO,mediana típica +1.4%/ano
+quebras,mb_pct_silvicultura 2008→2009,+20.7%,INFO,mediana típica +1.4%/ano
+quebras,mb_pct_silvicultura 2009→2010,+19.1%,INFO,mediana típica +1.4%/ano
+quebras,mb_pct_silvicultura 2010→2011,+15.1%,INFO,mediana típica +1.4%/ano
+quebras,mb_pct_agua 2021→2022,+12.1%,INFO,mediana típica -0.1%/ano

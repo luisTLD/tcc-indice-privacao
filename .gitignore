@@ -1,0 +1,20 @@
+# dados originais: cada um baixa da fonte (src/comum/baixa_brutos.py); só a lista deles vai para o repositório
+/dados/brutos/*
+!/dados/brutos/MANIFESTO.csv
+/dados/brutos_diferentes/
+
+# texto do artigo
+/artigo/
+
+# refeitos a cada rodada; as listas de arquivos lidos trazem os caminhos da máquina
+/resultados/arquivos_lidos/
+/resultados/rodar_tudo_log.txt
+/resultados_antes_*/
+
+# projeto do Google Earth Engine, de cada pessoa
+/ee_project.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/

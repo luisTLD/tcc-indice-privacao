@@ -1,0 +1,46 @@
+ano,o_que_muda,forma_a,normalizacao_a,forma_b,normalizacao_b,spearman,dif_media_posicao,tres_piores_em_comum_de_39
+2000,normalização,soma,nenhuma,soma,vetorial,0.9957347142451501,16.902696365767877,34
+2000,normalização,soma,nenhuma,soma,minmax,0.9982927565585699,10.628370457209847,36
+2000,forma de agregar,soma,nenhuma,distância,nenhuma,0.991045730497373,24.466588511137164,30
+2000,as duas,soma,nenhuma,distância,vetorial,0.9716784360768418,44.96600234466589,28
+2000,as duas,soma,nenhuma,distância,minmax,0.9839511189327651,33.18640093786635,30
+2000,normalização,soma,vetorial,soma,minmax,0.998567365602722,9.542790152403283,37
+2000,as duas,soma,vetorial,distância,nenhuma,0.9954607432421483,17.425556858147715,33
+2000,forma de agregar,soma,vetorial,distância,vetorial,0.9863214804751093,30.703399765533412,32
+2000,as duas,soma,vetorial,distância,minmax,0.9936565175458801,20.553341148886282,35
+2000,as duas,soma,minmax,distância,nenhuma,0.9932850422543718,21.12543962485346,31
+2000,as duas,soma,minmax,distância,vetorial,0.979019408863768,38.08675263774912,30
+2000,forma de agregar,soma,minmax,distância,minmax,0.9901002308510218,25.54044548651817,33
+2000,normalização,distância,nenhuma,distância,vetorial,0.9923300686636682,23.678780773739742,34
+2000,normalização,distância,nenhuma,distância,minmax,0.9973501184301047,13.444314185228604,32
+2000,normalização,distância,vetorial,distância,minmax,0.9963568043666453,14.68229777256741,36
+2010,normalização,soma,nenhuma,soma,vetorial,0.9945539127564185,18.92379835873388,36
+2010,normalização,soma,nenhuma,soma,minmax,0.9978305247470832,11.920281359906213,35
+2010,forma de agregar,soma,nenhuma,distância,nenhuma,0.9955313917986034,17.603751465416178,35
+2010,as duas,soma,nenhuma,distância,vetorial,0.9799247312522338,37.575615474794844,30
+2010,as duas,soma,nenhuma,distância,minmax,0.9885618943031855,28.471277842907387,31
+2010,normalização,soma,vetorial,soma,minmax,0.9981528322008618,10.966002344665885,36
+2010,as duas,soma,vetorial,distância,nenhuma,0.9931821822871191,20.966002344665885,34
+2010,forma de agregar,soma,vetorial,distância,vetorial,0.9926952408819956,22.722157092614303,31
+2010,as duas,soma,vetorial,distância,minmax,0.993691300455859,21.113716295427903,33
+2010,as duas,soma,minmax,distância,nenhuma,0.9960292379070221,15.821805392731536,34
+2010,as duas,soma,minmax,distância,vetorial,0.9872615857735538,29.95076201641266,30
+2010,forma de agregar,soma,minmax,distância,minmax,0.994581889894128,19.74208675263775,34
+2010,normalização,distância,nenhuma,distância,vetorial,0.9878351654330495,28.628370457209847,31
+2010,normalização,distância,nenhuma,distância,minmax,0.9960083758948671,16.09847596717468,34
+2010,normalização,distância,vetorial,distância,minmax,0.9930545547224884,20.096131301289567,33
+2022,normalização,soma,nenhuma,soma,vetorial,0.9931737717446839,21.017584994138335,34
+2022,normalização,soma,nenhuma,soma,minmax,0.9969956382346893,14.037514654161782,37
+2022,forma de agregar,soma,nenhuma,distância,nenhuma,0.9939145955238667,19.10902696365768,34
+2022,as duas,soma,nenhuma,distância,vetorial,0.9822866822521429,34.68933177022274,31
+2022,as duas,soma,nenhuma,distância,minmax,0.9885988620207395,27.960140679953106,31
+2022,normalização,soma,vetorial,soma,minmax,0.9973189704212241,13.355216881594373,36
+2022,as duas,soma,vetorial,distância,nenhuma,0.9831219941253037,32.11723329425557,31
+2022,forma de agregar,soma,vetorial,distância,vetorial,0.9929082499532779,21.500586166471276,32
+2022,as duas,soma,vetorial,distância,minmax,0.9877053337262635,27.36459554513482,30
+2022,as duas,soma,minmax,distância,nenhuma,0.990481586113069,22.87456037514654,34
+2022,as duas,soma,minmax,distância,vetorial,0.9881366108746726,27.962485345838218,33
+2022,forma de agregar,soma,minmax,distância,minmax,0.9936808984516519,19.746776084407973,33
+2022,normalização,distância,nenhuma,distância,vetorial,0.9810333180835052,35.59906213364596,32
+2022,normalização,distância,nenhuma,distância,minmax,0.9932807113083821,20.808909730363425,36
+2022,normalização,distância,vetorial,distância,minmax,0.9871982456884562,29.191090269636575,33

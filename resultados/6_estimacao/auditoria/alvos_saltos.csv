@@ -1,0 +1,17 @@
+alvo,periodo,regra,municipios
+renda_pc_real,2000→2010,renda dobra ou cai à metade,47
+renda_pc_real,2010→2022,renda dobra ou cai à metade,2
+pct_pobres_linha_fixa,2000→2010,muda mais de 20 p.p.,348
+pct_pobres_linha_fixa,2010→2022,muda mais de 20 p.p.,69
+pct_dom_agua_rede,2000→2010,muda mais de 20 p.p.,25
+pct_dom_agua_rede,2010→2022,muda mais de 20 p.p.,61
+pct_dom_esgoto_rede,2000→2010,muda mais de 20 p.p.,77
+pct_dom_esgoto_rede,2010→2022,muda mais de 20 p.p.,86
+pct_dom_lixo_coletado,2000→2010,muda mais de 20 p.p.,249
+pct_dom_lixo_coletado,2010→2022,muda mais de 20 p.p.,96
+taxa_alfabetizacao_15mais,2000→2010,muda mais de 20 p.p.,0
+taxa_alfabetizacao_15mais,2010→2022,muda mais de 20 p.p.,0
+pct_25mais_fund_completo,2000→2010,muda mais de 20 p.p.,33
+pct_25mais_fund_completo,2010→2022,muda mais de 20 p.p.,162
+moradores_por_domicilio,2000→2010,muda mais de 1 morador,6
+moradores_por_domicilio,2010→2022,muda mais de 1 morador,8

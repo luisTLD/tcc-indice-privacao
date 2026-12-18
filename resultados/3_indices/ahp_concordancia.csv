@@ -1,0 +1,4 @@
+comparacao,spearman,kendall,tres_piores_em_comum_de_39,quinto_pior_em_comum_de_171
+"índice com pesos do AHP × índice de pesos iguais, Censo 2022",0.9965559505438448,0.9513399270181465,37,166
+"TOPSIS com pesos do AHP × TOPSIS de pesos iguais, Censo 2022",0.9962149658854863,0.947448662274546,34,164
+"índice × TOPSIS, os dois com pesos do AHP, Censo 2022",0.9770341728266315,0.8722597405456578,30,146

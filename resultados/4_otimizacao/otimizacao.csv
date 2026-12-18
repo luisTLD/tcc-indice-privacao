@@ -1,0 +1,9 @@
+metodo,base,objetivo,valor,melhor_do_sorteio,solver,nit,nfev,sucesso,segundos,evolucao_diferencial
+MaxS,3 Censos,incerteza da ordem (menor melhor),26.104044548651817,26.45496287612349,differential_evolution,390,57704,True,203.8,
+MaxIR,3 Censos,informação retida (maior melhor),0.7096429706998819,0.7089222170153263,SLSQP,14,98,True,9.0,0.7096429706925198
+MaxS,2000,incerteza da ordem (menor melhor),22.18991793669402,22.453692848769048,differential_evolution,274,40479,True,52.2,
+MaxIR,2000,informação retida (maior melhor),0.7464301278093538,0.7460521298269368,SLSQP,12,85,True,8.4,0.746430127801705
+MaxS,2010,incerteza da ordem (menor melhor),24.769636576787807,25.063305978898008,differential_evolution,267,39055,True,51.3,
+MaxIR,2010,informação retida (maior melhor),0.72274385733764,0.7220366704775575,SLSQP,13,91,True,7.9,0.7227438573309065
+MaxS,2022,incerteza da ordem (menor melhor),31.039566236811254,31.468053927315356,differential_evolution,388,56225,True,73.8,
+MaxIR,2022,informação retida (maior melhor),0.6633480594397803,0.6630707065734315,SLSQP,13,92,True,8.8,0.6633480594375252

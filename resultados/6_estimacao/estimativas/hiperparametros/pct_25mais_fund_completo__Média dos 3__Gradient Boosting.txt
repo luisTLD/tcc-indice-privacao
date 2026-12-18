@@ -1,0 +1,1 @@
+{'n_estimators': 500, 'learning_rate': 0.01, 'max_depth': 4, 'min_samples_leaf': 20, 'subsample': 0.6, 'max_features': None, 'loss': 'squared_error'}

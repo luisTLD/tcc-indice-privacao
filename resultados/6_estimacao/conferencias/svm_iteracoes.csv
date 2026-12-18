@@ -1,0 +1,5 @@
+variante,limite_de_iteracoes,treinos,pararam_no_limite,maior_numero_de_iteracoes
+completo,300000,488,1,300000
+sem_satelite,300000,488,0,42805
+completo,3000000,488,0,326002
+sem_satelite,3000000,488,0,42805

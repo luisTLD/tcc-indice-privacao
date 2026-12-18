@@ -1,0 +1,61 @@
+metodo,base,privacao,dimensao,peso
+iguais,fixo,pobres,renda,0.3333333333333333
+iguais,fixo,sem_agua,serviços,0.1111111111111111
+iguais,fixo,sem_esgoto,serviços,0.1111111111111111
+iguais,fixo,sem_lixo,serviços,0.1111111111111111
+iguais,fixo,analf,educação,0.16666666666666666
+iguais,fixo,sem_fund,educação,0.16666666666666666
+AHP,fixo,pobres,renda,0.3333333333333333
+AHP,fixo,sem_agua,serviços,0.1333333333333333
+AHP,fixo,sem_esgoto,serviços,0.1333333333333333
+AHP,fixo,sem_lixo,serviços,0.0666666666666666
+AHP,fixo,analf,educação,0.25
+AHP,fixo,sem_fund,educação,0.0833333333333333
+MaxS,3 Censos,pobres,renda,0.35163567087034037
+MaxS,3 Censos,sem_agua,serviços,0.11477289117475717
+MaxS,3 Censos,sem_esgoto,serviços,0.10140463937591032
+MaxS,3 Censos,sem_lixo,serviços,0.09803053995001845
+MaxS,3 Censos,analf,educação,0.219298863026648
+MaxS,3 Censos,sem_fund,educação,0.11485739560232577
+MaxIR,3 Censos,pobres,renda,0.2
+MaxIR,3 Censos,sem_agua,serviços,0.10648928262689683
+MaxIR,3 Censos,sem_esgoto,serviços,0.06851090223781164
+MaxIR,3 Censos,sem_lixo,serviços,0.1290831004455353
+MaxIR,3 Censos,analf,educação,0.2851720210918003
+MaxIR,3 Censos,sem_fund,educação,0.21074469359795586
+MaxS,2000,pobres,renda,0.3467374092431976
+MaxS,2000,sem_agua,serviços,0.13180800100952508
+MaxS,2000,sem_esgoto,serviços,0.1041770786724975
+MaxS,2000,sem_lixo,serviços,0.08330256348377577
+MaxS,2000,analf,educação,0.22415150268452722
+MaxS,2000,sem_fund,educação,0.1098234449064767
+MaxIR,2000,pobres,renda,0.2
+MaxIR,2000,sem_agua,serviços,0.12737039055532018
+MaxIR,2000,sem_esgoto,serviços,0.08235781566636663
+MaxIR,2000,sem_lixo,serviços,0.10237684221926613
+MaxIR,2000,analf,educação,0.19648209736322617
+MaxIR,2000,sem_fund,educação,0.29141285419582097
+MaxS,2010,pobres,renda,0.35760172506921983
+MaxS,2010,sem_agua,serviços,0.11332204453557122
+MaxS,2010,sem_esgoto,serviços,0.09961548166620135
+MaxS,2010,sem_lixo,serviços,0.09812190080647043
+MaxS,2010,analf,educação,0.2126780848664445
+MaxS,2010,sem_fund,educação,0.11866076305609265
+MaxIR,2010,pobres,renda,0.19999999999999996
+MaxIR,2010,sem_agua,serviços,0.11518302453748219
+MaxIR,2010,sem_esgoto,serviços,0.07028173693397374
+MaxIR,2010,sem_lixo,serviços,0.11453523852854405
+MaxIR,2010,analf,educação,0.2829196115244439
+MaxIR,2010,sem_fund,educação,0.21708038847555602
+MaxS,2022,pobres,renda,0.36538767913261233
+MaxS,2022,sem_agua,serviços,0.1083924088854087
+MaxS,2022,sem_esgoto,serviços,0.09694133387336532
+MaxS,2022,sem_lixo,serviços,0.09051779295247891
+MaxS,2022,analf,educação,0.23486348244547647
+MaxS,2022,sem_fund,educação,0.10389730271065814
+MaxIR,2022,pobres,renda,0.2399933974710983
+MaxIR,2022,sem_agua,serviços,0.09379203252463451
+MaxIR,2022,sem_esgoto,serviços,0.05777797097510225
+MaxIR,2022,sem_lixo,serviços,0.11606588935661756
+MaxIR,2022,analf,educação,0.32876748069963113
+MaxIR,2022,sem_fund,educação,0.16360322897291626

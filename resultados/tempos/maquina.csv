@@ -1,0 +1,13 @@
+item,valor
+processador,12th Gen Intel(R) Core(TM) i7-1260P
+núcleos físicos,12
+processadores lógicos,16
+memória (GB),15.6
+sistema,"Windows 11 (10.0.26300), AMD64"
+Python,3.11.9
+numpy,2.2.6
+scipy,1.14.1
+pandas,2.2.3
+scikit-learn,1.5.2
+joblib,1.6.0
+lido em,13/12/2026

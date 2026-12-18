@@ -1,0 +1,64 @@
+cod_ibge,municipio,regiao,grupo,listas,iguais,AHP,TOPSIS,BoD,MaxS,MaxIR
+3116308,Cipotânea,Barbacena,nas seis listas,6,1,1,1,1,1,1
+3150802,Piranga,Barbacena,nas seis listas,6,1,1,1,1,1,1
+3133907,Itaverava,Barbacena,"na lista dos pesos iguais, mas não nas seis",5,1,1,1,0,1,1
+3115409,Catas Altas da Noruega,Barbacena,só na lista de outros métodos,1,0,0,0,1,0,0
+3125903,Ferros,Belo Horizonte,nas seis listas,6,1,1,1,1,1,1
+3158508,Santana de Pirapama,Belo Horizonte,nas seis listas,6,1,1,1,1,1,1
+3164803,São Sebastião do Rio Preto,Belo Horizonte,"na lista dos pesos iguais, mas não nas seis",4,1,1,0,0,1,1
+3132800,Itambé do Mato Dentro,Belo Horizonte,só na lista de outros métodos,2,0,0,1,1,0,0
+3150406,Piedade dos Gerais,Divinópolis,nas seis listas,6,1,1,1,1,1,1
+3107000,Biquinhas,Divinópolis,"na lista dos pesos iguais, mas não nas seis",5,1,1,1,0,1,1
+3146404,Paineiras,Divinópolis,"na lista dos pesos iguais, mas não nas seis",2,1,0,0,0,1,0
+3155306,Rio Manso,Divinópolis,só na lista de outros métodos,2,0,1,1,0,0,0
+3110400,Camacho,Divinópolis,só na lista de outros métodos,1,0,0,0,1,0,0
+3141306,Medeiros,Divinópolis,só na lista de outros métodos,1,0,0,0,1,0,0
+3145802,Onça de Pitangui,Divinópolis,só na lista de outros métodos,1,0,0,0,0,0,1
+3163508,São José do Jacuri,Governador Valadares,nas seis listas,6,1,1,1,1,1,1
+3164506,São Sebastião do Maranhão,Governador Valadares,nas seis listas,6,1,1,1,1,1,1
+3126950,Frei Lagonegro,Governador Valadares,"na lista dos pesos iguais, mas não nas seis",3,1,1,0,0,0,1
+3156007,Rio Vermelho,Governador Valadares,só na lista de outros métodos,2,0,0,1,0,1,0
+3144672,Nova Belém,Governador Valadares,só na lista de outros métodos,1,0,0,0,1,0,0
+3108800,Braúnas,Ipatinga,nas seis listas,6,1,1,1,1,1,1
+3130556,Imbé de Minas,Ipatinga,"na lista dos pesos iguais, mas não nas seis",5,1,1,1,0,1,1
+3171154,Vermelho Novo,Ipatinga,"na lista dos pesos iguais, mas não nas seis",5,1,1,0,1,1,1
+3100500,Açucena,Ipatinga,só na lista de outros métodos,2,0,0,1,1,0,0
+3138674,Luisburgo,Juiz de Fora,nas seis listas,6,1,1,1,1,1,1
+3148756,Pedra Bonita,Juiz de Fora,nas seis listas,6,1,1,1,1,1,1
+3103702,Araponga,Juiz de Fora,"na lista dos pesos iguais, mas não nas seis",4,1,1,0,0,1,1
+3158904,Santana do Manhuaçu,Juiz de Fora,só na lista de outros métodos,2,0,0,1,1,0,0
+3108255,Bonito de Minas,Montes Claros,"na lista dos pesos iguais, mas não nas seis",5,1,1,1,0,1,1
+3127073,Fruta de Leite,Montes Claros,"na lista dos pesos iguais, mas não nas seis",5,1,1,1,0,1,1
+3146552,Pai Pedro,Montes Claros,"na lista dos pesos iguais, mas não nas seis",5,1,1,0,1,1,1
+3129657,Ibiracatu,Montes Claros,só na lista de outros métodos,1,0,0,1,0,0,0
+3155603,Rio Pardo de Minas,Montes Claros,só na lista de outros métodos,1,0,0,0,1,0,0
+3157377,Santa Cruz de Salinas,Montes Claros,só na lista de outros métodos,1,0,0,0,1,0,0
+3126208,Formoso,Patos de Minas,nas seis listas,6,1,1,1,1,1,1
+3154457,Riachinho,Patos de Minas,nas seis listas,6,1,1,1,1,1,1
+3170529,Urucuia,Patos de Minas,nas seis listas,6,1,1,1,1,1,1
+3140407,Marmelópolis,Pouso Alegre,"na lista dos pesos iguais, mas não nas seis",5,1,1,1,0,1,1
+3171709,Virgínia,Pouso Alegre,"na lista dos pesos iguais, mas não nas seis",5,1,0,1,1,1,1
+3172202,Wenceslau Braz,Pouso Alegre,"na lista dos pesos iguais, mas não nas seis",5,1,1,1,0,1,1
+3114808,Carvalhos,Pouso Alegre,só na lista de outros métodos,1,0,0,0,1,0,0
+3121100,Delfim Moreira,Pouso Alegre,só na lista de outros métodos,1,0,1,0,0,0,0
+3167400,Silvianópolis,Pouso Alegre,só na lista de outros métodos,1,0,0,0,1,0,0
+3160207,Santo Antônio do Itambé,Teófilo Otoni,"na lista dos pesos iguais, mas não nas seis",5,1,1,1,0,1,1
+3165552,Setubinha,Teófilo Otoni,"na lista dos pesos iguais, mas não nas seis",5,1,1,0,1,1,1
+3137007,Ladainha,Teófilo Otoni,"na lista dos pesos iguais, mas não nas seis",4,1,1,0,0,1,1
+3113008,Caraí,Teófilo Otoni,só na lista de outros métodos,1,0,0,1,0,0,0
+3143153,Monte Formoso,Teófilo Otoni,só na lista de outros métodos,1,0,0,0,1,0,0
+3145307,Novo Cruzeiro,Teófilo Otoni,só na lista de outros métodos,1,0,0,0,1,0,0
+3157658,Santa Helena de Minas,Teófilo Otoni,só na lista de outros métodos,1,0,0,1,0,0,0
+3170438,União de Minas,Uberaba,nas seis listas,6,1,1,1,1,1,1
+3171105,Veríssimo,Uberaba,nas seis listas,6,1,1,1,1,1,1
+3153004,Pratinha,Uberaba,"na lista dos pesos iguais, mas não nas seis",5,1,1,1,1,1,0
+3116902,Comendador Gomes,Uberaba,só na lista de outros métodos,1,0,0,0,0,0,1
+3115003,Cascalho Rico,Uberlândia,nas seis listas,6,1,1,1,1,1,1
+3129103,Gurinhatã,Uberlândia,nas seis listas,6,1,1,1,1,1,1
+3127909,Grupiara,Uberlândia,"na lista dos pesos iguais, mas não nas seis",4,1,1,1,0,1,0
+3100104,Abadia dos Dourados,Uberlândia,só na lista de outros métodos,2,0,0,0,1,0,1
+3145109,Nova Resende,Varginha,nas seis listas,6,1,1,1,1,1,1
+3116407,Claraval,Varginha,"na lista dos pesos iguais, mas não nas seis",5,1,1,1,0,1,1
+3151701,Poço Fundo,Varginha,"na lista dos pesos iguais, mas não nas seis",5,1,1,1,0,1,1
+3111606,Campos Gerais,Varginha,só na lista de outros métodos,1,0,0,0,1,0,0
+3165206,São Tomé das Letras,Varginha,só na lista de outros métodos,1,0,0,0,1,0,0

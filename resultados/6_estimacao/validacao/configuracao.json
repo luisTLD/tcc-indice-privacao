@@ -1,0 +1,39 @@
+{
+ "r00": {
+  "estrutura": "residuo",
+  "transf": "logit",
+  "conjuntos": {
+   "E": [
+    "C__alvo",
+    "luz_soma_part_mg__t0",
+    "luz_soma_part_mg__d",
+    "mb_pct_urbano__t0",
+    "mb_pct_urbano__d",
+    "mb_urbano_km2__d",
+    "mb_pct_agricultura__t0",
+    "mb_pct_agricultura__d",
+    "mb_pct_pastagem__t0",
+    "mb_pct_pastagem__d",
+    "mb_pct_floresta__t0",
+    "mb_pct_floresta__d",
+    "mb_pct_silvicultura__d",
+    "mb_pct_mosaico_usos__d",
+    "C__renda_pc_real",
+    "C__pct_pobres_linha_fixa",
+    "C__pct_dom_lixo_coletado",
+    "C__taxa_alfabetizacao_15mais",
+    "C__pct_25mais_fund_completo",
+    "C__pct_dom_agua_rede",
+    "C__pct_dom_esgoto_rede",
+    "C__moradores_por_domicilio"
+   ]
+  },
+  "media3": true,
+  "grade": {
+   "SVM poli": 12,
+   "Random Forest": 8,
+   "Gradient Boosting": 10
+  },
+  "rf_arvores": 300
+ }
+}

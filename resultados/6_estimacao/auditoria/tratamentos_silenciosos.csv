@@ -1,0 +1,13 @@
+tratamento,coluna,afetados,de
+negativo vira 0 antes do log (transforma),luz_soma_part_mg,0,22178
+negativo vira 0 antes do log (transforma),mb_pct_urbano,0,22178
+negativo vira 0 antes do log (transforma),mb_urbano_km2,0,22178
+negativo vira 0 antes do log (transforma),mb_pct_silvicultura,0,22178
+"alvo em % levado a 0,5/99,5 antes do logit, Censo 2022",pct_pobres_linha_fixa,2,853
+"alvo em % levado a 0,5/99,5 antes do logit, Censo 2010",pct_dom_agua_rede,1,853
+"alvo em % levado a 0,5/99,5 antes do logit, Censo 2022",pct_dom_agua_rede,6,853
+"alvo em % levado a 0,5/99,5 antes do logit, Censo 2000",pct_dom_esgoto_rede,67,853
+"alvo em % levado a 0,5/99,5 antes do logit, Censo 2010",pct_dom_esgoto_rede,23,853
+"alvo em % levado a 0,5/99,5 antes do logit, Censo 2022",pct_dom_esgoto_rede,16,853
+"alvo em % levado a 0,5/99,5 antes do logit, Censo 2010",pct_dom_lixo_coletado,4,853
+"alvo em % levado a 0,5/99,5 antes do logit, Censo 2022",pct_dom_lixo_coletado,13,853

@@ -1,0 +1,12 @@
+﻿variavel,descricao,unidade,fonte,anos
+mb_pct_urbano,% da área do município em área urbanizada (classes [24]),%,"MapBiomas Coleção 11, estatística por município (MAPBIOMAS_BRAZIL-COL.11-BIOME_STATE_MUNICIPALITY, COVERAGE_11)",2000–2025
+mb_pct_mineracao,% da área do município em mineração (classes [30]),%,"MapBiomas Coleção 11, estatística por município (MAPBIOMAS_BRAZIL-COL.11-BIOME_STATE_MUNICIPALITY, COVERAGE_11)",2000–2025
+mb_pct_floresta,"% da área do município em floresta (formação florestal, savânica, mangue, alagável, restinga arborizada) (classes [3, 4, 5, 6, 49])",%,"MapBiomas Coleção 11, estatística por município (MAPBIOMAS_BRAZIL-COL.11-BIOME_STATE_MUNICIPALITY, COVERAGE_11)",2000–2025
+mb_pct_campo_natural,"% da área do município em formação natural não florestal (campo, área úmida, afloramento rochoso, apicum, restinga herbácea) (classes [11, 12, 13, 29, 32, 50])",%,"MapBiomas Coleção 11, estatística por município (MAPBIOMAS_BRAZIL-COL.11-BIOME_STATE_MUNICIPALITY, COVERAGE_11)",2000–2025
+mb_pct_pastagem,% da área do município em pastagem (classes [15]),%,"MapBiomas Coleção 11, estatística por município (MAPBIOMAS_BRAZIL-COL.11-BIOME_STATE_MUNICIPALITY, COVERAGE_11)",2000–2025
+mb_pct_agricultura,"% da área do município em agricultura (lavouras temporárias e perenes) (classes [18, 19, 20, 35, 36, 39, 40, 41, 46, 47, 48, 62])",%,"MapBiomas Coleção 11, estatística por município (MAPBIOMAS_BRAZIL-COL.11-BIOME_STATE_MUNICIPALITY, COVERAGE_11)",2000–2025
+mb_pct_silvicultura,"% da área do município em silvicultura (eucalipto, pinus) (classes [9])",%,"MapBiomas Coleção 11, estatística por município (MAPBIOMAS_BRAZIL-COL.11-BIOME_STATE_MUNICIPALITY, COVERAGE_11)",2000–2025
+mb_pct_mosaico_usos,% da área do município em mosaico de usos (classes [21]),%,"MapBiomas Coleção 11, estatística por município (MAPBIOMAS_BRAZIL-COL.11-BIOME_STATE_MUNICIPALITY, COVERAGE_11)",2000–2025
+mb_pct_agua,"% da área do município em água (rio, lago, aquicultura) (classes [26, 31, 33])",%,"MapBiomas Coleção 11, estatística por município (MAPBIOMAS_BRAZIL-COL.11-BIOME_STATE_MUNICIPALITY, COVERAGE_11)",2000–2025
+mb_pct_outra_area_nao_veg,"% da área do município em outra área não vegetada (praia, outras) (classes [22, 23, 25, 75])",%,"MapBiomas Coleção 11, estatística por município (MAPBIOMAS_BRAZIL-COL.11-BIOME_STATE_MUNICIPALITY, COVERAGE_11)",2000–2025
+mb_urbano_km2,Área urbanizada (classe 24),km²,"MapBiomas Coleção 11, estatística por município (MAPBIOMAS_BRAZIL-COL.11-BIOME_STATE_MUNICIPALITY, COVERAGE_11)",2000–2025

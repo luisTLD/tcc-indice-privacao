@@ -1,0 +1,25 @@
+# Bibliotecas que o código importa, nas versões usadas no trabalho (Python 3.11.9).
+# Instalar: python -m pip install -r requirements.txt
+
+# índices, otimização, comparação e testes
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.14.1
+
+# estimação entre Censos
+scikit-learn==1.5.2
+joblib==1.6.0
+
+# mapa e tratamento dos dados
+matplotlib==3.11.2
+geopandas==1.2.0
+pyproj==3.7.2
+rasterio==1.4.4
+openpyxl==3.1.5
+
+# download dos dados brutos
+requests==2.34.2
+truststore==0.10.4
+
+# Só para refazer quatro arquivos do Google Earth Engine, que exige conta (ver o README.md):
+# earthengine-api==1.7.47

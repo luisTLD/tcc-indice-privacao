@@ -1,0 +1,3 @@
+# o git guarda e entrega cada arquivo como está, sem trocar as quebras de linha: o teste.py só abre se o SHA-256 da tabela
+# da validação for o registrado
+* -text

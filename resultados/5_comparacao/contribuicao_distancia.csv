@@ -1,0 +1,25 @@
+ano,indice,versao,referencia,d_m,privacao_do_d_m
+2000,iguais,linear,pobres,0.6593064830385866,sem_lixo
+2000,iguais,não linear,pobres,0.6633378404684505,sem_lixo
+2000,AHP,linear,pobres,0.7591058025569728,sem_lixo
+2000,AHP,não linear,pobres,0.7617216429852083,sem_lixo
+2000,MaxS,linear,pobres,0.6783209721092422,sem_lixo
+2000,MaxS,não linear,pobres,0.6807596919521843,sem_lixo
+2000,MaxIR,linear,analf,0.700011756089979,sem_lixo
+2000,MaxIR,não linear,analf,0.6516394592627743,sem_esgoto
+2010,iguais,linear,pobres,0.691590680148273,sem_lixo
+2010,iguais,não linear,pobres,0.6801668534140075,sem_lixo
+2010,AHP,linear,pobres,0.7895153702843292,sem_lixo
+2010,AHP,não linear,pobres,0.7889606662601936,sem_lixo
+2010,MaxS,linear,pobres,0.712845433803404,sem_lixo
+2010,MaxS,não linear,pobres,0.704502256049969,sem_lixo
+2010,MaxIR,linear,analf,0.7175252355638888,sem_lixo
+2010,MaxIR,não linear,analf,0.6837546253927924,sem_lixo
+2022,iguais,linear,pobres,0.9442072613948684,sem_lixo
+2022,iguais,não linear,pobres,0.9991781027923705,sem_lixo
+2022,AHP,linear,pobres,1.0364826606783752,sem_lixo
+2022,AHP,não linear,pobres,1.0377678990741817,sem_lixo
+2022,MaxS,linear,pobres,0.9480371217916874,sem_lixo
+2022,MaxS,não linear,pobres,0.9969294723044217,sem_lixo
+2022,MaxIR,linear,analf,0.6490676853027944,sem_lixo
+2022,MaxIR,não linear,analf,0.6481830617254503,sem_lixo

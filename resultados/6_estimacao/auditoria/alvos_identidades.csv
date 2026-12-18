@@ -1,0 +1,16 @@
+alvo,ano,conta,maior_diferenca,"municipios_dif_maior_0,01"
+pct_dom_agua_rede,2000,dom_agua_rede ÷ n_domicilios,2.842170943040401e-14,0
+pct_dom_agua_rede,2010,dom_agua_rede ÷ n_domicilios,2.842170943040401e-14,0
+pct_dom_agua_rede,2022,dom_agua_rede ÷ n_domicilios,2.842170943040401e-14,0
+pct_dom_esgoto_rede,2000,dom_esgoto_rede ÷ n_domicilios,2.842170943040401e-14,0
+pct_dom_esgoto_rede,2010,dom_esgoto_rede ÷ n_domicilios,2.842170943040401e-14,0
+pct_dom_esgoto_rede,2022,dom_esgoto_rede ÷ n_domicilios,2.842170943040401e-14,0
+pct_dom_lixo_coletado,2000,dom_lixo_coletado ÷ n_domicilios,1.4210854715202004e-14,0
+pct_dom_lixo_coletado,2010,dom_lixo_coletado ÷ n_domicilios,2.842170943040401e-14,0
+pct_dom_lixo_coletado,2022,dom_lixo_coletado ÷ n_domicilios,2.842170943040401e-14,0
+taxa_alfabetizacao_15mais,2000,pop_15mais_alfab ÷ pop_15mais,2.842170943040401e-14,0
+taxa_alfabetizacao_15mais,2010,pop_15mais_alfab ÷ pop_15mais,2.842170943040401e-14,0
+taxa_alfabetizacao_15mais,2022,pop_15mais_alfab ÷ pop_15mais,2.842170943040401e-14,0
+moradores_por_domicilio,2000,moradores_dpp ÷ n_domicilios,1.3322676295501878e-15,0
+moradores_por_domicilio,2010,moradores_dpp ÷ n_domicilios,1.3322676295501878e-15,0
+moradores_por_domicilio,2022,moradores_dpp ÷ n_domicilios,8.881784197001252e-16,0

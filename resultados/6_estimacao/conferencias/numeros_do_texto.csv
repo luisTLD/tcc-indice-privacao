@@ -1,0 +1,37 @@
+nome,valor
+agua_base_mudanca,"7,65"
+agua_base_queda,58
+agua_base_mg,"90,44"
+agua_base_eam_Repetir 2010,"8,25"
+agua_base_eam_Convergência,"4,52"
+agua_base_eam_RF,"4,74"
+agua_base_eam_SVM,"4,66"
+agua_base_eam_GB,"4,62"
+agua_base_eam_Média 3,"4,65"
+agua_base_repetir_erra_menos,3
+agua_base_repetir_erra_mais,0
+agua_base_repetir_empata,0
+agua_base_convergência_erra_menos,0
+agua_base_convergência_erra_mais,2
+agua_base_convergência_empata,1
+agua_alt_mudanca,"2,90"
+agua_alt_queda,185
+agua_alt_mg,"87,89"
+agua_alt_eam_Repetir 2010,"4,98"
+agua_alt_eam_Convergência,"4,68"
+agua_alt_eam_RF,"4,48"
+agua_alt_eam_SVM,"4,55"
+agua_alt_eam_GB,"4,43"
+agua_alt_eam_Média 3,"4,45"
+agua_alt_repetir_erra_menos,2
+agua_alt_repetir_erra_mais,0
+agua_alt_repetir_empata,1
+agua_alt_convergência_erra_menos,3
+agua_alt_convergência_erra_mais,0
+agua_alt_convergência_empata,0
+sat_validação_piora,12
+sat_validação_empata,12
+sat_validação_melhora,0
+sat_teste_piora,8
+sat_teste_empata,12
+sat_teste_melhora,4

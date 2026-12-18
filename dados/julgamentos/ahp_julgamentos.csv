@@ -1,0 +1,8 @@
+julgador,data,matriz,criterio_a,criterio_b,mais_importante,intensidade
+J1,23/11/2026,dimensões,renda,serviços,igual,1
+J1,23/11/2026,dimensões,renda,educação,igual,1
+J1,23/11/2026,dimensões,serviços,educação,igual,1
+J1,23/11/2026,serviços,água,esgoto,igual,1
+J1,23/11/2026,serviços,água,lixo,água,2
+J1,23/11/2026,serviços,esgoto,lixo,esgoto,2
+J1,23/11/2026,educação,alfabetização,fundamental,alfabetização,3

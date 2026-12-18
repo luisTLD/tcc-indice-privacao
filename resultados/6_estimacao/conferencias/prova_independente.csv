@@ -1,0 +1,289 @@
+parte,alvo,metodo,comparado,n,dif_relativa_max,igual
+teste,renda_pc_real,Convergência,p_convergencia,853,2.515205574045824e-16,True
+teste,renda_pc_real,Repetir 2010,p_persistencia,853,2.3973348570776513e-16,True
+teste,renda_pc_real,Random Forest,p_frente,853,2.5080338510093513e-16,True
+teste,renda_pc_real,Random Forest,teste_mae,1,1.399552771702592e-16,True
+teste,renda_pc_real,SVM poli,p_frente,853,6.754181402057753e-14,True
+teste,renda_pc_real,SVM poli,teste_mae,1,3.97513382438688e-15,True
+teste,renda_pc_real,Gradient Boosting,p_frente,853,2.4770540053757575e-16,True
+teste,renda_pc_real,Gradient Boosting,teste_mae,1,0.0,True
+teste,renda_pc_real,Média dos 3,p_frente,853,2.3081831050022534e-14,True
+teste,pct_pobres_linha_fixa,Convergência,p_convergencia,853,2.4086421446171427e-16,True
+teste,pct_pobres_linha_fixa,Repetir 2010,p_persistencia,853,0.0,True
+teste,pct_pobres_linha_fixa,Random Forest,p_frente,853,2.4585223302282894e-16,True
+teste,pct_pobres_linha_fixa,Random Forest,teste_mae,1,0.0,True
+teste,pct_pobres_linha_fixa,SVM poli,p_frente,853,9.897088723058098e-14,True
+teste,pct_pobres_linha_fixa,SVM poli,teste_mae,1,6.271328972141582e-16,True
+teste,pct_pobres_linha_fixa,Gradient Boosting,p_frente,853,2.304621520113589e-16,True
+teste,pct_pobres_linha_fixa,Gradient Boosting,teste_mae,1,0.0,True
+teste,pct_pobres_linha_fixa,Média dos 3,p_frente,853,3.321274415523075e-14,True
+teste,pct_dom_agua_rede,Convergência,p_convergencia,853,1.5775897913296336e-16,True
+teste,pct_dom_agua_rede,Repetir 2010,p_persistencia,853,0.0,True
+teste,pct_dom_agua_rede,Random Forest,p_frente,853,1.8364749102254393e-16,True
+teste,pct_dom_agua_rede,Random Forest,teste_mae,1,0.0,True
+teste,pct_dom_agua_rede,SVM poli,p_frente,853,4.131933861872838e-15,True
+teste,pct_dom_agua_rede,SVM poli,teste_mae,1,0.0,True
+teste,pct_dom_agua_rede,Gradient Boosting,p_frente,853,1.7993839350445071e-16,True
+teste,pct_dom_agua_rede,Gradient Boosting,teste_mae,1,0.0,True
+teste,pct_dom_agua_rede,Média dos 3,p_frente,853,1.4793615391318432e-15,True
+teste,pct_dom_esgoto_rede,Convergência,p_convergencia,853,2.0451803891649038e-16,True
+teste,pct_dom_esgoto_rede,Repetir 2010,p_persistencia,853,0.0,True
+teste,pct_dom_esgoto_rede,Random Forest,p_frente,853,2.1015556065914008e-16,True
+teste,pct_dom_esgoto_rede,Random Forest,teste_mae,1,0.0,True
+teste,pct_dom_esgoto_rede,SVM poli,p_frente,853,1.837395745922398e-14,True
+teste,pct_dom_esgoto_rede,SVM poli,teste_mae,1,1.4007793363548198e-16,True
+teste,pct_dom_esgoto_rede,Gradient Boosting,p_frente,853,2.310716608726811e-16,True
+teste,pct_dom_esgoto_rede,Gradient Boosting,teste_mae,1,0.0,True
+teste,pct_dom_esgoto_rede,Média dos 3,p_frente,853,6.2011384720982965e-15,True
+teste,pct_dom_lixo_coletado,Convergência,p_convergencia,853,1.577190152227753e-16,True
+teste,pct_dom_lixo_coletado,Repetir 2010,p_persistencia,853,0.0,True
+teste,pct_dom_lixo_coletado,Random Forest,p_frente,853,1.5757263991919908e-16,True
+teste,pct_dom_lixo_coletado,Random Forest,teste_mae,1,0.0,True
+teste,pct_dom_lixo_coletado,SVM poli,p_frente,853,3.461160494228375e-14,True
+teste,pct_dom_lixo_coletado,SVM poli,teste_mae,1,1.6755387485365895e-15,True
+teste,pct_dom_lixo_coletado,Gradient Boosting,p_frente,853,1.5768518476623582e-16,True
+teste,pct_dom_lixo_coletado,Gradient Boosting,teste_mae,1,0.0,True
+teste,pct_dom_lixo_coletado,Média dos 3,p_frente,853,1.0767227032320529e-14,True
+teste,taxa_alfabetizacao_15mais,Convergência,p_convergencia,853,1.577177861074569e-16,True
+teste,taxa_alfabetizacao_15mais,Repetir 2010,p_persistencia,853,0.0,True
+teste,taxa_alfabetizacao_15mais,Random Forest,p_frente,853,1.5772778360715505e-16,True
+teste,taxa_alfabetizacao_15mais,Random Forest,teste_mae,1,1.1102230246251565e-16,True
+teste,taxa_alfabetizacao_15mais,SVM poli,p_frente,853,8.353162629327142e-15,True
+teste,taxa_alfabetizacao_15mais,SVM poli,teste_mae,1,3.885780586188048e-15,True
+teste,taxa_alfabetizacao_15mais,Gradient Boosting,p_frente,853,1.577364970639977e-16,True
+teste,taxa_alfabetizacao_15mais,Gradient Boosting,teste_mae,1,1.1102230246251565e-16,True
+teste,taxa_alfabetizacao_15mais,Média dos 3,p_frente,853,2.617873915567728e-15,True
+teste,pct_25mais_fund_completo,Convergência,p_convergencia,853,1.9848902435449837e-16,True
+teste,pct_25mais_fund_completo,Repetir 2010,p_persistencia,853,0.0,True
+teste,pct_25mais_fund_completo,Random Forest,p_frente,853,2.0749483779811185e-16,True
+teste,pct_25mais_fund_completo,Random Forest,teste_mae,1,1.1889134702734208e-16,True
+teste,pct_25mais_fund_completo,SVM poli,p_frente,853,4.196454937298317e-15,True
+teste,pct_25mais_fund_completo,SVM poli,teste_mae,1,0.0,True
+teste,pct_25mais_fund_completo,Gradient Boosting,p_frente,853,2.185986045004724e-16,True
+teste,pct_25mais_fund_completo,Gradient Boosting,teste_mae,1,1.1274506800024432e-16,True
+teste,pct_25mais_fund_completo,Média dos 3,p_frente,853,1.3306090035125715e-15,True
+teste,moradores_por_domicilio,Convergência,p_convergencia,853,1.8015910997581095e-16,True
+teste,moradores_por_domicilio,Repetir 2010,p_persistencia,853,0.0,True
+teste,moradores_por_domicilio,Random Forest,p_frente,853,1.8083381546023496e-16,True
+teste,moradores_por_domicilio,Random Forest,teste_mae,1,6.938893903907228e-17,True
+teste,moradores_por_domicilio,SVM poli,p_frente,853,1.425503012899823e-15,True
+teste,moradores_por_domicilio,SVM poli,teste_mae,1,1.3877787807814457e-17,True
+teste,moradores_por_domicilio,Gradient Boosting,p_frente,853,1.7857197181184508e-16,True
+teste,moradores_por_domicilio,Gradient Boosting,teste_mae,1,1.3877787807814457e-17,True
+teste,moradores_por_domicilio,Média dos 3,p_frente,853,6.298470875633459e-16,True
+estimativas,renda_pc_real,Random Forest,âncora 2023,853,2.359980815642137e-16,True
+estimativas,renda_pc_real,Random Forest,encadeado 2023,853,2.359980815642137e-16,True
+estimativas,renda_pc_real,Random Forest,âncora 2024,853,2.229438712462523e-16,True
+estimativas,renda_pc_real,Random Forest,encadeado 2024,853,2.1967184970394806e-16,True
+estimativas,renda_pc_real,Random Forest,âncora 2025,853,2.517583173221841e-16,True
+estimativas,renda_pc_real,Random Forest,encadeado 2025,853,2.487683613435274e-16,True
+estimativas,renda_pc_real,SVM poli,âncora 2023,853,2.045399429818021e-14,True
+estimativas,renda_pc_real,SVM poli,encadeado 2023,853,2.045399429818021e-14,True
+estimativas,renda_pc_real,SVM poli,âncora 2024,853,3.1170427933212776e-14,True
+estimativas,renda_pc_real,SVM poli,encadeado 2024,853,2.389722930183597e-14,True
+estimativas,renda_pc_real,SVM poli,âncora 2025,853,5.3209986365999303e-14,True
+estimativas,renda_pc_real,SVM poli,encadeado 2025,853,2.308276508863618e-14,True
+estimativas,renda_pc_real,Gradient Boosting,âncora 2023,853,2.2195000428042752e-16,True
+estimativas,renda_pc_real,Gradient Boosting,encadeado 2023,853,2.2195000428042752e-16,True
+estimativas,renda_pc_real,Gradient Boosting,âncora 2024,853,2.2084694123160903e-16,True
+estimativas,renda_pc_real,Gradient Boosting,encadeado 2024,853,2.4671141450357527e-16,True
+estimativas,renda_pc_real,Gradient Boosting,âncora 2025,853,2.476190103558437e-16,True
+estimativas,renda_pc_real,Gradient Boosting,encadeado 2025,853,2.5182503686924506e-16,True
+estimativas,renda_pc_real,Média dos 3,âncora 2023,853,7.217917222260008e-15,True
+estimativas,renda_pc_real,Média dos 3,encadeado 2023,853,7.217917222260008e-15,True
+estimativas,renda_pc_real,Média dos 3,âncora 2024,853,1.0816265432162847e-14,True
+estimativas,renda_pc_real,Média dos 3,encadeado 2024,853,7.89385278819365e-15,True
+estimativas,renda_pc_real,Média dos 3,âncora 2025,853,1.7770771466814398e-14,True
+estimativas,renda_pc_real,Média dos 3,encadeado 2025,853,7.335679253455487e-15,True
+estimativas,pct_pobres_linha_fixa,Random Forest,âncora 2023,853,2.397037155447326e-16,True
+estimativas,pct_pobres_linha_fixa,Random Forest,encadeado 2023,853,2.397037155447326e-16,True
+estimativas,pct_pobres_linha_fixa,Random Forest,âncora 2024,853,2.266960065560783e-16,True
+estimativas,pct_pobres_linha_fixa,Random Forest,encadeado 2024,853,2.4350879660620675e-16,True
+estimativas,pct_pobres_linha_fixa,Random Forest,âncora 2025,853,2.4277607053871774e-16,True
+estimativas,pct_pobres_linha_fixa,Random Forest,encadeado 2025,853,2.434227457765704e-16,True
+estimativas,pct_pobres_linha_fixa,SVM poli,âncora 2023,853,2.853413728830704e-14,True
+estimativas,pct_pobres_linha_fixa,SVM poli,encadeado 2023,853,2.853413728830704e-14,True
+estimativas,pct_pobres_linha_fixa,SVM poli,âncora 2024,853,6.496629834368888e-14,True
+estimativas,pct_pobres_linha_fixa,SVM poli,encadeado 2024,853,4.1201869348291854e-14,True
+estimativas,pct_pobres_linha_fixa,SVM poli,âncora 2025,853,9.17536697158969e-14,True
+estimativas,pct_pobres_linha_fixa,SVM poli,encadeado 2025,853,5.5100492112083654e-14,True
+estimativas,pct_pobres_linha_fixa,Gradient Boosting,âncora 2023,853,2.3424106384115903e-16,True
+estimativas,pct_pobres_linha_fixa,Gradient Boosting,encadeado 2023,853,2.3424106384115903e-16,True
+estimativas,pct_pobres_linha_fixa,Gradient Boosting,âncora 2024,853,2.416567563889514e-16,True
+estimativas,pct_pobres_linha_fixa,Gradient Boosting,encadeado 2024,853,2.4368025445990707e-16,True
+estimativas,pct_pobres_linha_fixa,Gradient Boosting,âncora 2025,853,2.3945671548311627e-16,True
+estimativas,pct_pobres_linha_fixa,Gradient Boosting,encadeado 2025,853,2.341543804440691e-16,True
+estimativas,pct_pobres_linha_fixa,Média dos 3,âncora 2023,853,9.001270983281574e-15,True
+estimativas,pct_pobres_linha_fixa,Média dos 3,encadeado 2023,853,9.001270983281574e-15,True
+estimativas,pct_pobres_linha_fixa,Média dos 3,âncora 2024,853,2.161364321116833e-14,True
+estimativas,pct_pobres_linha_fixa,Média dos 3,encadeado 2024,853,1.374737810587043e-14,True
+estimativas,pct_pobres_linha_fixa,Média dos 3,âncora 2025,853,3.0812172750751404e-14,True
+estimativas,pct_pobres_linha_fixa,Média dos 3,encadeado 2025,853,1.7755948269439445e-14,True
+estimativas,pct_dom_agua_rede,Random Forest,âncora 2023,853,1.6735559376561683e-16,True
+estimativas,pct_dom_agua_rede,Random Forest,encadeado 2023,853,1.6735559376561683e-16,True
+estimativas,pct_dom_agua_rede,Random Forest,âncora 2024,853,1.622410258629949e-16,True
+estimativas,pct_dom_agua_rede,Random Forest,encadeado 2024,853,1.6405649229249395e-16,True
+estimativas,pct_dom_agua_rede,Random Forest,âncora 2025,853,1.5758973517606713e-16,True
+estimativas,pct_dom_agua_rede,Random Forest,encadeado 2025,853,1.5761964412846566e-16,True
+estimativas,pct_dom_agua_rede,SVM poli,âncora 2023,853,1.1403851183898839e-15,True
+estimativas,pct_dom_agua_rede,SVM poli,encadeado 2023,853,1.1403851183898839e-15,True
+estimativas,pct_dom_agua_rede,SVM poli,âncora 2024,853,2.0182876960541378e-15,True
+estimativas,pct_dom_agua_rede,SVM poli,encadeado 2024,853,1.4478038140630002e-15,True
+estimativas,pct_dom_agua_rede,SVM poli,âncora 2025,853,2.7198280529015805e-15,True
+estimativas,pct_dom_agua_rede,SVM poli,encadeado 2025,853,1.947585009962749e-15,True
+estimativas,pct_dom_agua_rede,Gradient Boosting,âncora 2023,853,1.5729788534780956e-16,True
+estimativas,pct_dom_agua_rede,Gradient Boosting,encadeado 2023,853,1.5729788534780956e-16,True
+estimativas,pct_dom_agua_rede,Gradient Boosting,âncora 2024,853,1.619633085337755e-16,True
+estimativas,pct_dom_agua_rede,Gradient Boosting,encadeado 2024,853,1.5752195833060914e-16,True
+estimativas,pct_dom_agua_rede,Gradient Boosting,âncora 2025,853,1.6011735326151727e-16,True
+estimativas,pct_dom_agua_rede,Gradient Boosting,encadeado 2025,853,1.5768135058212273e-16,True
+estimativas,pct_dom_agua_rede,Média dos 3,âncora 2023,853,4.369202716713027e-16,True
+estimativas,pct_dom_agua_rede,Média dos 3,encadeado 2023,853,4.369202716713027e-16,True
+estimativas,pct_dom_agua_rede,Média dos 3,âncora 2024,853,6.312527247387852e-16,True
+estimativas,pct_dom_agua_rede,Média dos 3,encadeado 2024,853,5.776714268612825e-16,True
+estimativas,pct_dom_agua_rede,Média dos 3,âncora 2025,853,9.868006274981492e-16,True
+estimativas,pct_dom_agua_rede,Média dos 3,encadeado 2025,853,7.734770582462612e-16,True
+estimativas,pct_dom_esgoto_rede,Random Forest,âncora 2023,853,2.3445276664570135e-16,True
+estimativas,pct_dom_esgoto_rede,Random Forest,encadeado 2023,853,2.3445276664570135e-16,True
+estimativas,pct_dom_esgoto_rede,Random Forest,âncora 2024,853,1.9312800974126926e-16,True
+estimativas,pct_dom_esgoto_rede,Random Forest,encadeado 2024,853,1.916396885528733e-16,True
+estimativas,pct_dom_esgoto_rede,Random Forest,âncora 2025,853,1.9677751467312996e-16,True
+estimativas,pct_dom_esgoto_rede,Random Forest,encadeado 2025,853,2.1773915757197384e-16,True
+estimativas,pct_dom_esgoto_rede,SVM poli,âncora 2023,853,2.3335715705470994e-15,True
+estimativas,pct_dom_esgoto_rede,SVM poli,encadeado 2023,853,2.3335715705470994e-15,True
+estimativas,pct_dom_esgoto_rede,SVM poli,âncora 2024,853,5.316430094675804e-15,True
+estimativas,pct_dom_esgoto_rede,SVM poli,encadeado 2024,853,3.0550864962923884e-15,True
+estimativas,pct_dom_esgoto_rede,SVM poli,âncora 2025,853,7.606468295196348e-15,True
+estimativas,pct_dom_esgoto_rede,SVM poli,encadeado 2025,853,3.641316454795767e-15,True
+estimativas,pct_dom_esgoto_rede,Gradient Boosting,âncora 2023,853,2.0565688330309794e-16,True
+estimativas,pct_dom_esgoto_rede,Gradient Boosting,encadeado 2023,853,2.0565688330309794e-16,True
+estimativas,pct_dom_esgoto_rede,Gradient Boosting,âncora 2024,853,1.8931922674315327e-16,True
+estimativas,pct_dom_esgoto_rede,Gradient Boosting,encadeado 2024,853,2.1147567973836718e-16,True
+estimativas,pct_dom_esgoto_rede,Gradient Boosting,âncora 2025,853,2.0867128889919212e-16,True
+estimativas,pct_dom_esgoto_rede,Gradient Boosting,encadeado 2025,853,2.170810798435849e-16,True
+estimativas,pct_dom_esgoto_rede,Média dos 3,âncora 2023,853,1.1102230246251565e-15,True
+estimativas,pct_dom_esgoto_rede,Média dos 3,encadeado 2023,853,1.1102230246251565e-15,True
+estimativas,pct_dom_esgoto_rede,Média dos 3,âncora 2024,853,2.0703235351352094e-15,True
+estimativas,pct_dom_esgoto_rede,Média dos 3,encadeado 2024,853,1.3363932696049217e-15,True
+estimativas,pct_dom_esgoto_rede,Média dos 3,âncora 2025,853,2.728447703306377e-15,True
+estimativas,pct_dom_esgoto_rede,Média dos 3,encadeado 2025,853,1.7061249729141254e-15,True
+estimativas,pct_dom_lixo_coletado,Random Forest,âncora 2023,853,1.8815283515632065e-16,True
+estimativas,pct_dom_lixo_coletado,Random Forest,encadeado 2023,853,1.8815283515632065e-16,True
+estimativas,pct_dom_lixo_coletado,Random Forest,âncora 2024,853,1.6658693785979558e-16,True
+estimativas,pct_dom_lixo_coletado,Random Forest,encadeado 2024,853,1.7503979279519944e-16,True
+estimativas,pct_dom_lixo_coletado,Random Forest,âncora 2025,853,1.7504551056752527e-16,True
+estimativas,pct_dom_lixo_coletado,Random Forest,encadeado 2025,853,1.5775133506830022e-16,True
+estimativas,pct_dom_lixo_coletado,SVM poli,âncora 2023,853,2.1471515458743724e-14,True
+estimativas,pct_dom_lixo_coletado,SVM poli,encadeado 2023,853,2.1471515458743724e-14,True
+estimativas,pct_dom_lixo_coletado,SVM poli,âncora 2024,853,3.04364367588265e-14,True
+estimativas,pct_dom_lixo_coletado,SVM poli,encadeado 2024,853,2.6841061410289842e-14,True
+estimativas,pct_dom_lixo_coletado,SVM poli,âncora 2025,853,4.427574567620619e-14,True
+estimativas,pct_dom_lixo_coletado,SVM poli,encadeado 2025,853,2.9453046914530774e-14,True
+estimativas,pct_dom_lixo_coletado,Gradient Boosting,âncora 2023,853,1.6808381370435302e-16,True
+estimativas,pct_dom_lixo_coletado,Gradient Boosting,encadeado 2023,853,1.6808381370435302e-16,True
+estimativas,pct_dom_lixo_coletado,Gradient Boosting,âncora 2024,853,1.5743841141343984e-16,True
+estimativas,pct_dom_lixo_coletado,Gradient Boosting,encadeado 2024,853,1.8011766426363908e-16,True
+estimativas,pct_dom_lixo_coletado,Gradient Boosting,âncora 2025,853,1.576976485525267e-16,True
+estimativas,pct_dom_lixo_coletado,Gradient Boosting,encadeado 2025,853,1.5770133224841368e-16,True
+estimativas,pct_dom_lixo_coletado,Média dos 3,âncora 2023,853,7.046677083905451e-15,True
+estimativas,pct_dom_lixo_coletado,Média dos 3,encadeado 2023,853,7.046677083905451e-15,True
+estimativas,pct_dom_lixo_coletado,Média dos 3,âncora 2024,853,1.0022423426456568e-14,True
+estimativas,pct_dom_lixo_coletado,Média dos 3,encadeado 2024,853,8.994504980970166e-15,True
+estimativas,pct_dom_lixo_coletado,Média dos 3,âncora 2025,853,1.4222197524657047e-14,True
+estimativas,pct_dom_lixo_coletado,Média dos 3,encadeado 2025,853,9.421805147951021e-15,True
+estimativas,taxa_alfabetizacao_15mais,Random Forest,âncora 2023,853,1.5770418747311462e-16,True
+estimativas,taxa_alfabetizacao_15mais,Random Forest,encadeado 2023,853,1.5770418747311462e-16,True
+estimativas,taxa_alfabetizacao_15mais,Random Forest,âncora 2024,853,1.5765955406101101e-16,True
+estimativas,taxa_alfabetizacao_15mais,Random Forest,encadeado 2024,853,1.5752919407501303e-16,True
+estimativas,taxa_alfabetizacao_15mais,Random Forest,âncora 2025,853,1.5761014878960253e-16,True
+estimativas,taxa_alfabetizacao_15mais,Random Forest,encadeado 2025,853,1.5773682543528182e-16,True
+estimativas,taxa_alfabetizacao_15mais,SVM poli,âncora 2023,853,4.686130533356367e-16,True
+estimativas,taxa_alfabetizacao_15mais,SVM poli,encadeado 2023,853,4.686130533356367e-16,True
+estimativas,taxa_alfabetizacao_15mais,SVM poli,âncora 2024,853,4.707306539529293e-16,True
+estimativas,taxa_alfabetizacao_15mais,SVM poli,encadeado 2024,853,4.617564799324259e-16,True
+estimativas,taxa_alfabetizacao_15mais,SVM poli,âncora 2025,853,4.956900537519753e-16,True
+estimativas,taxa_alfabetizacao_15mais,SVM poli,encadeado 2025,853,4.641893357590667e-16,True
+estimativas,taxa_alfabetizacao_15mais,Gradient Boosting,âncora 2023,853,1.5759771825362816e-16,True
+estimativas,taxa_alfabetizacao_15mais,Gradient Boosting,encadeado 2023,853,1.5759771825362816e-16,True
+estimativas,taxa_alfabetizacao_15mais,Gradient Boosting,âncora 2024,853,1.5768571729429097e-16,True
+estimativas,taxa_alfabetizacao_15mais,Gradient Boosting,encadeado 2024,853,1.5760557718859035e-16,True
+estimativas,taxa_alfabetizacao_15mais,Gradient Boosting,âncora 2025,853,1.5761639267492783e-16,True
+estimativas,taxa_alfabetizacao_15mais,Gradient Boosting,encadeado 2025,853,1.5774277940892348e-16,True
+estimativas,taxa_alfabetizacao_15mais,Média dos 3,âncora 2023,853,4.620727857057899e-16,True
+estimativas,taxa_alfabetizacao_15mais,Média dos 3,encadeado 2023,853,4.620727857057899e-16,True
+estimativas,taxa_alfabetizacao_15mais,Média dos 3,âncora 2024,853,4.721128275831814e-16,True
+estimativas,taxa_alfabetizacao_15mais,Média dos 3,encadeado 2024,853,4.636004432710083e-16,True
+estimativas,taxa_alfabetizacao_15mais,Média dos 3,âncora 2025,853,4.716500511694517e-16,True
+estimativas,taxa_alfabetizacao_15mais,Média dos 3,encadeado 2025,853,4.486257813559938e-16,True
+estimativas,pct_25mais_fund_completo,Random Forest,âncora 2023,853,1.9667812438528908e-16,True
+estimativas,pct_25mais_fund_completo,Random Forest,encadeado 2023,853,1.9667812438528908e-16,True
+estimativas,pct_25mais_fund_completo,Random Forest,âncora 2024,853,1.8954429449094962e-16,True
+estimativas,pct_25mais_fund_completo,Random Forest,encadeado 2024,853,1.932715382790295e-16,True
+estimativas,pct_25mais_fund_completo,Random Forest,âncora 2025,853,1.859506550521522e-16,True
+estimativas,pct_25mais_fund_completo,Random Forest,encadeado 2025,853,1.9356876410435966e-16,True
+estimativas,pct_25mais_fund_completo,SVM poli,âncora 2023,853,1.1667952152908655e-14,True
+estimativas,pct_25mais_fund_completo,SVM poli,encadeado 2023,853,1.1837052908747908e-14,True
+estimativas,pct_25mais_fund_completo,SVM poli,âncora 2024,853,2.3060235836484722e-14,True
+estimativas,pct_25mais_fund_completo,SVM poli,encadeado 2024,853,1.4272317658901086e-14,True
+estimativas,pct_25mais_fund_completo,SVM poli,âncora 2025,853,3.691112591236395e-14,True
+estimativas,pct_25mais_fund_completo,SVM poli,encadeado 2025,853,2.181213093744728e-14,True
+estimativas,pct_25mais_fund_completo,Gradient Boosting,âncora 2023,853,2.0251247895388577e-16,True
+estimativas,pct_25mais_fund_completo,Gradient Boosting,encadeado 2023,853,2.0251247895388577e-16,True
+estimativas,pct_25mais_fund_completo,Gradient Boosting,âncora 2024,853,2.178601674081192e-16,True
+estimativas,pct_25mais_fund_completo,Gradient Boosting,encadeado 2024,853,1.9718235284553957e-16,True
+estimativas,pct_25mais_fund_completo,Gradient Boosting,âncora 2025,853,2.1990482946925194e-16,True
+estimativas,pct_25mais_fund_completo,Gradient Boosting,encadeado 2025,853,1.9023942720921748e-16,True
+estimativas,pct_25mais_fund_completo,Média dos 3,âncora 2023,853,3.8871116602549116e-15,True
+estimativas,pct_25mais_fund_completo,Média dos 3,encadeado 2023,853,3.8871116602549116e-15,True
+estimativas,pct_25mais_fund_completo,Média dos 3,âncora 2024,853,7.919242697048444e-15,True
+estimativas,pct_25mais_fund_completo,Média dos 3,encadeado 2024,853,4.645871394359146e-15,True
+estimativas,pct_25mais_fund_completo,Média dos 3,âncora 2025,853,1.2425834616839158e-14,True
+estimativas,pct_25mais_fund_completo,Média dos 3,encadeado 2025,853,7.275187261272168e-15,True
+estimativas,moradores_por_domicilio,Random Forest,âncora 2023,853,1.8819379169886017e-16,True
+estimativas,moradores_por_domicilio,Random Forest,encadeado 2023,853,1.8819379169886017e-16,True
+estimativas,moradores_por_domicilio,Random Forest,âncora 2024,853,1.8366327925039697e-16,True
+estimativas,moradores_por_domicilio,Random Forest,encadeado 2024,853,1.8738140319813465e-16,True
+estimativas,moradores_por_domicilio,Random Forest,âncora 2025,853,1.947427850018528e-16,True
+estimativas,moradores_por_domicilio,Random Forest,encadeado 2025,853,1.8543760502350722e-16,True
+estimativas,moradores_por_domicilio,SVM poli,âncora 2023,853,1.0179220210171216e-15,True
+estimativas,moradores_por_domicilio,SVM poli,encadeado 2023,853,1.0179220210171216e-15,True
+estimativas,moradores_por_domicilio,SVM poli,âncora 2024,853,1.3085775191972931e-15,True
+estimativas,moradores_por_domicilio,SVM poli,encadeado 2024,853,1.203759267752381e-15,True
+estimativas,moradores_por_domicilio,SVM poli,âncora 2025,853,2.452393832944047e-15,True
+estimativas,moradores_por_domicilio,SVM poli,encadeado 2025,853,1.3926888949306396e-15,True
+estimativas,moradores_por_domicilio,Gradient Boosting,âncora 2023,853,1.8921237660247068e-16,True
+estimativas,moradores_por_domicilio,Gradient Boosting,encadeado 2023,853,1.8921237660247068e-16,True
+estimativas,moradores_por_domicilio,Gradient Boosting,âncora 2024,853,1.903290428580334e-16,True
+estimativas,moradores_por_domicilio,Gradient Boosting,encadeado 2024,853,1.8879059212238052e-16,True
+estimativas,moradores_por_domicilio,Gradient Boosting,âncora 2025,853,1.8830134452709216e-16,True
+estimativas,moradores_por_domicilio,Gradient Boosting,encadeado 2025,853,1.853172638941472e-16,True
+estimativas,moradores_por_domicilio,Média dos 3,âncora 2023,853,5.189338735964022e-16,True
+estimativas,moradores_por_domicilio,Média dos 3,encadeado 2023,853,5.189338735964022e-16,True
+estimativas,moradores_por_domicilio,Média dos 3,âncora 2024,853,5.436175270378621e-16,True
+estimativas,moradores_por_domicilio,Média dos 3,encadeado 2024,853,5.223029965956964e-16,True
+estimativas,moradores_por_domicilio,Média dos 3,âncora 2025,853,8.667158109153195e-16,True
+estimativas,moradores_por_domicilio,Média dos 3,encadeado 2025,853,5.633849681891968e-16,True
+busca,renda_pc_real,Random Forest,combinação escolhida,1,0.0,True
+busca,renda_pc_real,SVM poli,combinação escolhida,1,0.0,True
+busca,renda_pc_real,Gradient Boosting,combinação escolhida,1,0.0,True
+busca,pct_pobres_linha_fixa,Random Forest,combinação escolhida,1,0.0,True
+busca,pct_pobres_linha_fixa,SVM poli,combinação escolhida,1,0.0,True
+busca,pct_pobres_linha_fixa,Gradient Boosting,combinação escolhida,1,0.0,True
+busca,pct_dom_agua_rede,Random Forest,combinação escolhida,1,0.0,True
+busca,pct_dom_agua_rede,SVM poli,combinação escolhida,1,0.0,True
+busca,pct_dom_agua_rede,Gradient Boosting,combinação escolhida,1,0.0,True
+busca,pct_dom_esgoto_rede,Random Forest,combinação escolhida,1,0.0,True
+busca,pct_dom_esgoto_rede,SVM poli,combinação escolhida,1,0.0,True
+busca,pct_dom_esgoto_rede,Gradient Boosting,combinação escolhida,1,0.0,True
+busca,pct_dom_lixo_coletado,Random Forest,combinação escolhida,1,0.0,True
+busca,pct_dom_lixo_coletado,SVM poli,combinação escolhida,1,0.0,True
+busca,pct_dom_lixo_coletado,Gradient Boosting,combinação escolhida,1,0.0,True
+busca,taxa_alfabetizacao_15mais,Random Forest,combinação escolhida,1,0.0,True
+busca,taxa_alfabetizacao_15mais,SVM poli,combinação escolhida,1,0.0,True
+busca,taxa_alfabetizacao_15mais,Gradient Boosting,combinação escolhida,1,0.0,True
+busca,pct_25mais_fund_completo,Random Forest,combinação escolhida,1,0.0,True
+busca,pct_25mais_fund_completo,SVM poli,combinação escolhida,1,0.0,True
+busca,pct_25mais_fund_completo,Gradient Boosting,combinação escolhida,1,0.0,True
+busca,moradores_por_domicilio,Random Forest,combinação escolhida,1,0.0,True
+busca,moradores_por_domicilio,SVM poli,combinação escolhida,1,0.0,True
+busca,moradores_por_domicilio,Gradient Boosting,combinação escolhida,1,0.0,True

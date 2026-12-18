@@ -1,0 +1,7 @@
+pasta,titulo,conteudo,recebe_de
+1_censo,1. Censo,"2000, 2010 e 2022 853 municípios 8 indicadores",
+2_satelite,2. Satélite,Luz noturna e uso do solo,
+3_indices,3. Índices,"6 privações Pesos iguais, AHP e TOPSIS",1_censo
+4_otimizacao,4. Otimização,"Pesos calculados: BoD, MaxS e MaxIR",3_indices
+5_comparacao,5. Comparação,"5 medidas e listas de prioridade, nos seis índices",4_otimizacao
+6_estimacao,"6. Estimação entre Censos, à parte dos índices","Reta de convergência, Random Forest, SVM polinomial e Gradient Boosting; teste de 2010 a 2022",1_censo; 2_satelite
